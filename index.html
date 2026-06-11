@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tinder Match Rueda 2026</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>🎡 Tinder Match Rueda</h1>
+    <p>Rueda Gigante • 30 de Agosto 2026</p>
+    <div id="countdown"></div>
+</header>
+
+<section class="stats">
+    <h2>Participantes Disponibles</h2>
+
+```
+<div class="levels">
+
+    <div class="level red">
+        <h3>🔴 Roja</h3>
+        <p>Guías: <span id="rojaGuias">0</span></p>
+        <p>Seguidores: <span id="rojaSeguidores">0</span></p>
+    </div>
+
+    <div class="level blue">
+        <h3>🔵 Azul</h3>
+        <p>Guías: <span id="azulGuias">0</span></p>
+        <p>Seguidores: <span id="azulSeguidores">0</span></p>
+    </div>
+
+    <div class="level white">
+        <h3>⚪ Blanca</h3>
+        <p>Guías: <span id="blancaGuias">0</span></p>
+        <p>Seguidores: <span id="blancaSeguidores">0</span></p>
+    </div>
+
+</div>
+```
+
+</section>
+
+<section class="card">
+
+<form id="participantForm">
+
+<h2>Buscar Pareja</h2>
+
+<input id="nombre" placeholder="Nombre completo" required>
+
+<input id="whatsapp" placeholder="WhatsApp" required>
+
+<select id="rol" required>
+<option value="">Selecciona tu rol</option>
+<option>Guía</option>
+<option>Seguidor(a)</option>
+</select>
+
+<select id="nivel" required>
+<option value="">Selecciona tu nivel</option>
+<option>Roja</option>
+<option>Azul</option>
+<option>Blanca</option>
+</select>
+
+<label>
+<input type="checkbox" id="flexible">
+Acepto bailar con otros niveles
+</label>
+
+<h3>Disponibilidad</h3>
+
+<div class="days">
+<label><input type="checkbox" value="Mie10">Mié 10</label>
+<label><input type="checkbox" value="Jue11">Jue 11</label>
+<label><input type="checkbox" value="Vie12">Vie 12</label>
+<label><input type="checkbox" value="Sab13">Sáb 13</label>
+
+<label><input type="checkbox" value="Mie17">Mié 17</label> <label><input type="checkbox" value="Jue18">Jue 18</label> <label><input type="checkbox" value="Vie19">Vie 19</label> <label><input type="checkbox" value="Sab20">Sáb 20</label>
+
+<label><input type="checkbox" value="Mie24">Mié 24</label> <label><input type="checkbox" value="Jue25">Jue 25</label> <label><input type="checkbox" value="Vie26">Vie 26</label> <label><input type="checkbox" value="Sab27">Sáb 27</label>
+
+</div>
+
+<button type="submit">
+Buscar Match
+</button>
+
+</form>
+
+</section>
+
+<section class="card">
+
+<h2>❤️ Tus Matches</h2>
+
+<div id="matches">
+Aún no hay matches.
+</div>
+
+</section>
+
+<section class="card">
+
+<h2>✅ Ya encontré pareja</h2>
+
+<input
+id="parejaWhatsapp"
+placeholder="WhatsApp de tu pareja">
+
+<button id="confirmarPareja">
+Confirmar Pareja
+</button>
+
+</section>
+
+<section class="card">
+
+<h2>❤️ Parejas Confirmadas</h2>
+
+<p>🔴 Roja: <span id="parejasRoja">0</span></p>
+
+<p>🔵 Azul: <span id="parejasAzul">0</span></p>
+
+<p>⚪ Blanca: <span id="parejasBlanca">0</span></p>
+
+</section>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
